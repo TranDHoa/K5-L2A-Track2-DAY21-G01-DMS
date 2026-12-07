@@ -45,7 +45,7 @@ Các mục tiêu chính:
 | Thành viên | Công việc |
 |---|---|
 | TV1 – Trần Đức Hòa | Gán nhãn State và Landmark c1, c2; thực hiện QC, chuẩn hóa dữ liệu, tổng hợp kết quả và đóng gói bài nộp. |
-| TV2 | Gán nhãn State và Landmark c3; gán overlap c1-r2; tham gia review và hiệu chỉnh dữ liệu. |
+| TV2 - Vũ Thị Thu Huyền | Gán nhãn State và Landmark c3; gán overlap c1-r2; tham gia review và hiệu chỉnh dữ liệu. |
 
 ## 3. Kết quả Auto QC trước và sau hiệu chỉnh
 
