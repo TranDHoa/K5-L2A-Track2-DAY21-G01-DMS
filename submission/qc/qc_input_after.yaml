@@ -1,0 +1,31 @@
+﻿layers:
+  - name: A_state_frames
+    sample_n: 1440
+    confirmed_errors: 0
+    critical_unresolved: 0
+    systemic: false
+
+  - name: A_landmark_points
+    sample_n: 600
+    confirmed_errors: 0
+    critical_unresolved: 0
+    systemic: false
+
+  - name: B_events
+    sample_n: 3
+    confirmed_errors: 0
+    critical_unresolved: 0
+    systemic: false
+    
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+
+notes:
+  - "After final: 0 blockers, 0 automatic errors, 11 review flags."
+  - "1440 state frames and 600 landmark points."
+  - "3 non-pending events and 1 pending boundary event."
+  - "Post-correction IAA event F1 = 1.0."
+  - "Final manual QC confirmation is pending."

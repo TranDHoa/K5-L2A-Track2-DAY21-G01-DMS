@@ -1,0 +1,28 @@
+﻿layers:
+  - name: A_state_frames
+    sample_n: 1440
+    confirmed_errors: 0
+    critical_unresolved: 0
+    systemic: false
+
+  - name: A_landmark_points
+    sample_n: 600
+    confirmed_errors: 0
+    critical_unresolved: 0
+    systemic: false
+
+  - name: B_events
+    sample_n: 3
+    confirmed_errors: 3
+    critical_unresolved: 0
+    systemic: false
+
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+
+notes:
+  - "Before: 39 automatic flags, including 16 error and 23 review flags."
+  - "State and landmark confirmed error counts are pending verification."

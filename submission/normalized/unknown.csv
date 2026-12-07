@@ -1,0 +1,12 @@
+clip_id,driver_id,field,start,end,reason
+g01-c1,g01-c1,eye,140,147,no_reason
+g01-c1,g01-c1,gaze,18,38,no_reason
+g01-c1,g01-c1,gaze,77,78,no_reason
+g01-c1,g01-c1,gaze,278,293,no_reason
+g01-c1,g01-c1,gaze,468,479,no_reason
+g01-c2,g01-c2,gaze,334,337,no_reason
+g01-c2,g01-c2,track,118,125,outside
+g01-c3,g01-c3,gaze,15,29,no_reason
+g01-c3,g01-c3,gaze,217,246,no_reason
+g01-c3,g01-c3,yawn_event,349,381,no_reason
+g01-c3,g01-c3,eyes_closed_event,217,246,no_reason
