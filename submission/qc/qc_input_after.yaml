@@ -1,7 +1,7 @@
 ﻿layers:
   - name: A_state_frames
     sample_n: 1440
-    confirmed_errors: 0
+    confirmed_errors: 141
     critical_unresolved: 0
     systemic: false
 

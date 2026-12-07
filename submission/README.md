@@ -8,19 +8,7 @@
 - Môi trường: VS Code, PowerShell, Python venv
 - Python: Python 3.12.10
 - CVAT: ghcr.io/thomasminh1995/cvat-vf-overlay:v2.83.1-vf.5
-- Toolkit: python : usage: python -m dms_lab [-h]
-At line:4 char:5
-+     python -m dms_lab --version 2>&1 | Out-String
-+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (usage: python -m dm 
-   s_lab [-h]:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-                         {preflight,labels,prepare,create-tasks,e
-xport,normalize,check,compare,qc,demo}
-                         ...
-python -m dms_lab: error: the following arguments are required: 
-cmd
+- Toolkit: dms_lab 1.1.0
 - Guideline: dms-lab-v1.1
 
 ## 2. Phân công công việc
@@ -121,3 +109,4 @@ CVAT token lên repository public.
 
 Kết quả chỉ phục vụ bài lab, không phải chứng nhận
 chất lượng hệ thống DMS thương mại.
+
